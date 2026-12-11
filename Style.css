@@ -1,0 +1,278 @@
+/* PINK RESUME THEME */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fff0f5;
+    color: #49313d;
+    line-height: 1.6;
+}
+
+/* Navigation */
+
+header {
+    background: #a83268;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+    color: #ffd5e5;
+}
+
+/* Resume heading */
+
+.container {
+    max-width: 950px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+.heading {
+    text-align: center;
+    color: #a83268;
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #98677e;
+    margin-bottom: 30px;
+}
+
+/* Profile */
+
+.resume-profile {
+    background: linear-gradient(135deg, #f7a8c4, #d94f88);
+    color: white;
+    text-align: center;
+    padding: 35px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: white;
+    color: #c13d78;
+    display: grid;
+    place-items: center;
+    font-size: 35px;
+    font-weight: bold;
+    margin: auto auto 15px;
+}
+
+/* Cards */
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 14px;
+    border-left: 5px solid #df6c9d;
+    box-shadow: 0 5px 18px #a8326812;
+}
+
+.card h2 {
+    color: #b53670;
+    margin-bottom: 15px;
+}
+
+/* Education timeline */
+
+.timeline {
+    border-left: 3px solid #e98ab0;
+    margin-left: 10px;
+    padding-left: 25px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -34px;
+    top: 5px;
+    width: 15px;
+    height: 15px;
+    background: #cf4f86;
+    border: 3px solid #f9c5d9;
+    border-radius: 50%;
+}
+
+.timeline-item h3 {
+    color: #a83268;
+}
+
+.year {
+    color: #c05b88;
+    font-weight: bold;
+}
+
+/* Skill progress diagrams */
+
+.skill {
+    margin: 18px 0;
+}
+
+.skill p {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.progress {
+    height: 12px;
+    background: #f9dce8;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, #f49cbd, #b83270);
+    border-radius: 20px;
+}
+
+/* Project flow diagram */
+
+.flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.flow-box {
+    background: #ffe1ec;
+    color: #a83268;
+    padding: 13px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.arrow {
+    color: #c13d78;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Strengths */
+
+.skills {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.skills span {
+    background: #ffe1ec;
+    color: #a83268;
+    padding: 9px 17px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* Buttons and footer */
+
+.btn {
+    background: #c13d78;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: #8e2456;
+}
+
+footer {
+    text-align: center;
+    background: #a83268;
+    color: white;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* Mobile view */
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .heading {
+        font-size: 30px;
+    }
+
+    .flow {
+        flex-direction: column;
+    }
+
+    .arrow {
+        transform: rotate(90deg);
+    }
+}
+
+@media print {
+    header, footer, .btn {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .card {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+}
